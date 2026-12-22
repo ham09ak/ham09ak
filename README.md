@@ -2,25 +2,32 @@
 
 **AI/ML Engineer | Data Scientist | Machine Learning Enthusiast**
 
-I build end-to-end machine learning systems across data analysis, computer vision, deep learning, and natural language processing. My work focuses on turning real-world data into reproducible, practical applications.
+I build projects across data science, computer vision, deep learning, natural language processing, and application development.
 
-## Featured Projects
+## Featured projects
 
-- **[Multimodal Emotion Recognition](https://github.com/ham09ak/Multimodal-emotion-recognition-Pytorch)** - Audio-visual emotion recognition using EfficientFace, PyTorch, and multiple multimodal fusion strategies. Reached 74% accuracy on RAVDESS.
-- **[Extreme Weather Predictor](https://github.com/ham09ak/Extreme-weather-predictor)** - OpenWeather data pipeline with scikit-learn Random Forest and PyTorch MLP models for rainfall and heatwave forecasting.
-- **[Mood to Music](https://github.com/ham09ak/Mood_to_Music)** - Python-based emotion-aware music recommendation project.
-- **[House Price Prediction](https://github.com/ham09ak/house_price_prediction)** - Regression-based house price prediction project using Python.
-- **[Object Detection with YOLOv3](https://github.com/ham09ak/Object-detection-yolo-v3)** - Computer vision experiment for object detection.
+### Machine learning and AI
 
-## Technical Toolkit
+- [Multimodal Emotion Recognition](https://github.com/ham09ak/Multimodal-emotion-recognition-Pytorch) — Audio-visual emotion recognition with PyTorch and multiple fusion strategies.
+- [Extreme Weather Predictor](https://github.com/ham09ak/Extreme-weather-predictor) — Forecast-data exploration with Random Forest and PyTorch models.
+- [House Price Prediction](https://github.com/ham09ak/house_price_prediction) — Notebook project exploring regression for house-price prediction.
+- [Object Detection with YOLOv3](https://github.com/ham09ak/Object-detection-yolo-v3) — Object-detection notebook.
+- [Mood to Music](https://github.com/ham09ak/Mood_to_Music) — Emotion-detection and music-recommendation scripts.
+
+### Applications and tools
+
+- [Ecommerce Backend](https://github.com/ham09ak/Ecommerce-Backend-Spring) — Java and Spring Boot backend.
+- [Python Web Scraper](https://github.com/ham09ak/web_scraper) — Tkinter desktop interface for web scraping.
+- [PDF Text Extraction](https://github.com/ham09ak/Text-extraction) — PDF extraction and text-processing utilities.
+
+## Technical toolkit
 
 **Languages:** Python, SQL, Java  
-**Machine Learning:** scikit-learn, PyTorch, Pandas, NumPy  
-**AI & Data:** NLP, Computer Vision, Regression, Classification, Feature Engineering  
-**Visualization:** Matplotlib  
+**Machine learning:** scikit-learn, PyTorch, Pandas, NumPy  
+**Areas:** NLP, computer vision, regression, classification, feature engineering  
 **Tools:** Git, Jupyter, REST APIs
 
-## Current Interests
+## Current interests
 
 - Applied deep learning
 - Multimodal AI
